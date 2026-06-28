@@ -1,0 +1,29 @@
+canonical_identifier: bkk:krp/KR1j0117/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR1j0117/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 異字一卷
+  identifiers:
+    krp: KR1j0117
+  tags:
+    tls-dates: dat04500
+    tls-internal: swl
+    kr-categories: KR1j
+  source:
+    repository: tls-texts
+    path: data/tls/KR1j0117.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR1j0117_001-CHANT.yaml, hash: 'sha256:cffe2970b41e344f2c8c2584597b00b36e584030d2d36a577a71aa7917b95bd4'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR1j0117_001-CHANT.markers.yaml, hash: 'sha256:d70c76604b5e35ea29d7be594fbb844c7d182a98337ea8b568383c42de1970b0'}
+table_of_contents:
+- ref: {seq: 1, marker_id: KR1j0117_CHANT_001-1a.1-h, span: [body, 0, 269]}
+  label: 異字
+  type: section
+  level: 1
+hash: sha256:376709f86e170fa68c442e64694ea3ea47d118bbff7eae35d0bf33ba19872b3d

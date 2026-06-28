@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR1j0117/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 異字雒郭忠恕汗簡卷上之二引朱育集字握耘籠並同上差同上引朱育奇字乘同上引朱育字略速同上引朱育集字鄈蒙替屠周造𧈩徒得切並同上頂汗簡卷中之二奔次同上引朱育集古字纓汗簡卷下之一引朱育集字蜙先恭切蠰乃當切蝎手葛切並同上箍以蔑束物廣韻上平聲十一模箍字注引異字苑䮧䮂䮧蕃大馬廣韻上平聲二十五寒䮧字注引異字苑䉔笒同上䉔字注引異字苑𩞁食也顧野王玉篇食部𩞁字注廣韻下平聲八戈𩞁字注並引異字苑𩛠骨𩛠廣韻下平聲八𩛠字注引異字苑鈞廣韻上聲三十三苛字注引異字苑䶓緝麻紵名廣韻去聲十二霽䶓字注引異字苑詅音相次廣韻下平聲十五青詅字注引異字音跉徐行不正貌同上跉字注引異字音
+  hash: sha256:47ad9a3ccd3812c2a85da2847374c214fd37c6fc033fc8db4f1e267eaadf47cd
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR1j0117_CHANT_001-1a.1-h}
+metadata:
+  title: 異字一卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR1j0117.xml
+hash: sha256:cffe2970b41e344f2c8c2584597b00b36e584030d2d36a577a71aa7917b95bd4
