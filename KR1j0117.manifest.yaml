@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR1j0117/v1
 canonical_location: https://kanripo.org/bkk/KR1j0117/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 異字一卷
   identifiers:
@@ -18,14 +18,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - seq: 1
-    filename: KR1j0117_001.yaml
-    hash: sha256:cffe2970b41e344f2c8c2584597b00b36e584030d2d36a577a71aa7917b95bd4
+  - {seq: 1, filename: KR1j0117_001.yaml, hash: 'sha256:cc8470c1703cd887a87a1e322fb8ff747f71549853f61897d5f037e636c561c9'}
   markers:
-  - seq: 1
-    role: markers
-    filename: assets/KR1j0117_001.markers.yaml
-    hash: sha256:6d2405ca741ca981114944baa85693d047c7baa5203b182a2f23b023e2f65229
+  - {seq: 1, role: markers, filename: assets/KR1j0117_001.markers.yaml, hash: 'sha256:2694dd057524a7e2e5edff9d04ab0a671cfb3e39c5280272728c69e51118955c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +32,7 @@ table_of_contents:
   label: 異字
   type: section
   level: 1
-hash: sha256:85ecea4ac230d76912050c09decb412f7d669ed6fd11875808b09f4f0a5bfd0f
+hash: sha256:7aaf486dc03580823887a9e1e5d2a5fb8ba6343dc98ddd4d9d25b472afeb7418
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
